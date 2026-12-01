@@ -1,5 +1,5 @@
 {
-  "crawled_at": "2026-11-30T10:18:09Z",
+  "crawled_at": "2026-12-01T17:52:47Z",
   "timezone": "Asia/Shanghai",
   "schedule": "工作日北京时间 09:30",
   "metrics": {
@@ -14,11 +14,11 @@
       "collector": "trendforce",
       "selector_label": "DDR5 16Gb (2Gx8) 4800/5600",
       "max_age_days": 3,
-      "date": "2026-11-30",
-      "value": 60.0,
+      "date": "2026-12-01",
+      "value": 59.433,
       "status": "ok",
-      "source_updated_at": "2026-11-30T18:10:00+08:00",
-      "last_success_at": "2026-11-30T10:18:09Z"
+      "source_updated_at": "2026-12-01T18:10:00+08:00",
+      "last_success_at": "2026-12-01T17:52:47Z"
     },
     "trendforce.dram_spot.ddr4_16gb": {
       "id": "trendforce.dram_spot.ddr4_16gb",
@@ -31,11 +31,11 @@
       "collector": "trendforce",
       "selector_label": "DDR4 16Gb (2Gx8) 3200",
       "max_age_days": 3,
-      "date": "2026-11-30",
-      "value": 76.125,
+      "date": "2026-12-01",
+      "value": 75.75,
       "status": "ok",
-      "source_updated_at": "2026-11-30T18:10:00+08:00",
-      "last_success_at": "2026-11-30T10:18:09Z"
+      "source_updated_at": "2026-12-01T18:10:00+08:00",
+      "last_success_at": "2026-12-01T17:52:47Z"
     },
     "trendforce.nand_spot.512gb_tlc": {
       "id": "trendforce.nand_spot.512gb_tlc",
@@ -50,9 +50,9 @@
       "max_age_days": 7,
       "date": "2026-11-23",
       "value": 13.786,
-      "status": "ok",
+      "status": "lagging",
       "source_updated_at": "2026-11-23T14:40:00+08:00",
-      "last_success_at": "2026-11-30T10:18:09Z"
+      "last_success_at": "2026-12-01T17:52:47Z"
     },
     "fred.PCOPPUSDM": {
       "id": "fred.PCOPPUSDM",
@@ -64,11 +64,11 @@
       "category": "material",
       "collector": "fred",
       "max_age_days": 75,
-      "date": "2026-09-01",
-      "value": 14473.05590909091,
-      "status": "lagging",
+      "date": "2026-10-01",
+      "value": 14507.9736363636,
+      "status": "ok",
       "source_updated_at": null,
-      "last_success_at": "2026-11-30T10:18:09Z"
+      "last_success_at": "2026-12-01T17:52:47Z"
     },
     "fred.PALUMUSDM": {
       "id": "fred.PALUMUSDM",
@@ -80,11 +80,11 @@
       "category": "material",
       "collector": "fred",
       "max_age_days": 75,
-      "date": "2026-09-01",
-      "value": 3283.054285714286,
-      "status": "lagging",
+      "date": "2026-10-01",
+      "value": 3060.8809090909,
+      "status": "ok",
       "source_updated_at": null,
-      "last_success_at": "2026-11-30T10:18:09Z"
+      "last_success_at": "2026-12-01T17:52:47Z"
     },
     "fred.PNICKUSDM": {
       "id": "fred.PNICKUSDM",
@@ -96,11 +96,11 @@
       "category": "material",
       "collector": "fred",
       "max_age_days": 75,
-      "date": "2026-09-01",
-      "value": 16323.8219047619,
-      "status": "lagging",
+      "date": "2026-10-01",
+      "value": 15436.3190909091,
+      "status": "ok",
       "source_updated_at": null,
-      "last_success_at": "2026-11-30T10:18:09Z"
+      "last_success_at": "2026-12-01T17:52:47Z"
     },
     "fred.PTINUSDM": {
       "id": "fred.PTINUSDM",
@@ -112,11 +112,11 @@
       "category": "material",
       "collector": "fred",
       "max_age_days": 75,
-      "date": "2026-09-01",
-      "value": 53711.67666666667,
-      "status": "lagging",
+      "date": "2026-10-01",
+      "value": 51696.305909090894,
+      "status": "ok",
       "source_updated_at": null,
-      "last_success_at": "2026-11-30T10:18:09Z"
+      "last_success_at": "2026-12-01T17:52:47Z"
     }
   }
 }
