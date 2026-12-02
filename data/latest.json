@@ -1,5 +1,5 @@
 {
-  "crawled_at": "2026-12-01T17:52:47Z",
+  "crawled_at": "2026-12-02T23:07:49Z",
   "timezone": "Asia/Shanghai",
   "schedule": "工作日北京时间 09:30",
   "metrics": {
@@ -14,11 +14,11 @@
       "collector": "trendforce",
       "selector_label": "DDR5 16Gb (2Gx8) 4800/5600",
       "max_age_days": 3,
-      "date": "2026-12-01",
-      "value": 59.433,
+      "date": "2026-12-02",
+      "value": 59.0,
       "status": "ok",
-      "source_updated_at": "2026-12-01T18:10:00+08:00",
-      "last_success_at": "2026-12-01T17:52:47Z"
+      "source_updated_at": "2026-12-02T18:10:00+08:00",
+      "last_success_at": "2026-12-02T23:07:49Z"
     },
     "trendforce.dram_spot.ddr4_16gb": {
       "id": "trendforce.dram_spot.ddr4_16gb",
@@ -31,11 +31,11 @@
       "collector": "trendforce",
       "selector_label": "DDR4 16Gb (2Gx8) 3200",
       "max_age_days": 3,
-      "date": "2026-12-01",
-      "value": 75.75,
+      "date": "2026-12-02",
+      "value": 74.875,
       "status": "ok",
-      "source_updated_at": "2026-12-01T18:10:00+08:00",
-      "last_success_at": "2026-12-01T17:52:47Z"
+      "source_updated_at": "2026-12-02T18:10:00+08:00",
+      "last_success_at": "2026-12-02T23:07:49Z"
     },
     "trendforce.nand_spot.512gb_tlc": {
       "id": "trendforce.nand_spot.512gb_tlc",
@@ -52,7 +52,7 @@
       "value": 13.786,
       "status": "lagging",
       "source_updated_at": "2026-11-23T14:40:00+08:00",
-      "last_success_at": "2026-12-01T17:52:47Z"
+      "last_success_at": "2026-12-02T23:07:49Z"
     },
     "fred.PCOPPUSDM": {
       "id": "fred.PCOPPUSDM",
@@ -68,7 +68,7 @@
       "value": 14507.9736363636,
       "status": "ok",
       "source_updated_at": null,
-      "last_success_at": "2026-12-01T17:52:47Z"
+      "last_success_at": "2026-12-02T23:07:49Z"
     },
     "fred.PALUMUSDM": {
       "id": "fred.PALUMUSDM",
@@ -84,7 +84,7 @@
       "value": 3060.8809090909,
       "status": "ok",
       "source_updated_at": null,
-      "last_success_at": "2026-12-01T17:52:47Z"
+      "last_success_at": "2026-12-02T23:07:49Z"
     },
     "fred.PNICKUSDM": {
       "id": "fred.PNICKUSDM",
@@ -100,7 +100,7 @@
       "value": 15436.3190909091,
       "status": "ok",
       "source_updated_at": null,
-      "last_success_at": "2026-12-01T17:52:47Z"
+      "last_success_at": "2026-12-02T23:07:49Z"
     },
     "fred.PTINUSDM": {
       "id": "fred.PTINUSDM",
@@ -116,7 +116,7 @@
       "value": 51696.305909090894,
       "status": "ok",
       "source_updated_at": null,
-      "last_success_at": "2026-12-01T17:52:47Z"
+      "last_success_at": "2026-12-02T23:07:49Z"
     }
   }
 }
