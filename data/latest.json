@@ -1,5 +1,5 @@
 {
-  "crawled_at": "2026-12-18T06:58:18Z",
+  "crawled_at": "2026-12-21T07:39:51Z",
   "timezone": "Asia/Shanghai",
   "schedule": "工作日北京时间 09:30",
   "metrics": {
@@ -14,11 +14,11 @@
       "collector": "trendforce",
       "selector_label": "DDR5 16Gb (2Gx8) 4800/5600",
       "max_age_days": 3,
-      "date": "2026-12-18",
-      "value": 51.333,
+      "date": "2026-12-21",
+      "value": 50.833,
       "status": "ok",
-      "source_updated_at": "2026-12-18T14:40:00+08:00",
-      "last_success_at": "2026-12-18T06:58:18Z"
+      "source_updated_at": "2026-12-21T14:40:00+08:00",
+      "last_success_at": "2026-12-21T07:39:51Z"
     },
     "trendforce.dram_spot.ddr4_16gb": {
       "id": "trendforce.dram_spot.ddr4_16gb",
@@ -31,11 +31,11 @@
       "collector": "trendforce",
       "selector_label": "DDR4 16Gb (2Gx8) 3200",
       "max_age_days": 3,
-      "date": "2026-12-18",
-      "value": 67.0,
+      "date": "2026-12-21",
+      "value": 66.25,
       "status": "ok",
-      "source_updated_at": "2026-12-18T14:40:00+08:00",
-      "last_success_at": "2026-12-18T06:58:18Z"
+      "source_updated_at": "2026-12-21T14:40:00+08:00",
+      "last_success_at": "2026-12-21T07:39:51Z"
     },
     "trendforce.nand_spot.512gb_tlc": {
       "id": "trendforce.nand_spot.512gb_tlc",
@@ -48,11 +48,11 @@
       "collector": "trendforce",
       "selector_label": "512Gb TLC",
       "max_age_days": 7,
-      "date": "2026-12-07",
-      "value": 10.069,
-      "status": "lagging",
-      "source_updated_at": "2026-12-07T14:40:00+08:00",
-      "last_success_at": "2026-12-18T06:58:18Z"
+      "date": "2026-12-14",
+      "value": 9.375,
+      "status": "ok",
+      "source_updated_at": "2026-12-14T14:40:00+08:00",
+      "last_success_at": "2026-12-21T07:39:51Z"
     },
     "fred.PCOPPUSDM": {
       "id": "fred.PCOPPUSDM",
@@ -66,9 +66,10 @@
       "max_age_days": 75,
       "date": "2026-11-01",
       "value": 13108.5580952381,
-      "status": "ok",
+      "status": "failed",
       "source_updated_at": null,
-      "last_success_at": "2026-12-18T06:58:18Z"
+      "last_success_at": "2026-12-18T06:58:18Z",
+      "error": "请求数据源失败：HTTP Error 403: Forbidden"
     },
     "fred.PALUMUSDM": {
       "id": "fred.PALUMUSDM",
@@ -82,9 +83,10 @@
       "max_age_days": 75,
       "date": "2026-11-01",
       "value": 3091.6438095238,
-      "status": "ok",
+      "status": "failed",
       "source_updated_at": null,
-      "last_success_at": "2026-12-18T06:58:18Z"
+      "last_success_at": "2026-12-18T06:58:18Z",
+      "error": "请求数据源失败：HTTP Error 403: Forbidden"
     },
     "fred.PNICKUSDM": {
       "id": "fred.PNICKUSDM",
@@ -98,9 +100,10 @@
       "max_age_days": 75,
       "date": "2026-11-01",
       "value": 15645.9228571429,
-      "status": "ok",
+      "status": "failed",
       "source_updated_at": null,
-      "last_success_at": "2026-12-18T06:58:18Z"
+      "last_success_at": "2026-12-18T06:58:18Z",
+      "error": "请求数据源失败：HTTP Error 403: Forbidden"
     },
     "fred.PTINUSDM": {
       "id": "fred.PTINUSDM",
@@ -114,9 +117,10 @@
       "max_age_days": 75,
       "date": "2026-11-01",
       "value": 44150.9166666667,
-      "status": "ok",
+      "status": "failed",
       "source_updated_at": null,
-      "last_success_at": "2026-12-18T06:58:18Z"
+      "last_success_at": "2026-12-18T06:58:18Z",
+      "error": "请求数据源失败：HTTP Error 403: Forbidden"
     }
   }
 }
