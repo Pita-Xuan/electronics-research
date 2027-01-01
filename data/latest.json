@@ -1,5 +1,5 @@
 {
-  "crawled_at": "2026-12-31T08:22:05Z",
+  "crawled_at": "2027-01-01T08:45:24Z",
   "timezone": "Asia/Shanghai",
   "schedule": "工作日北京时间 09:30",
   "metrics": {
@@ -17,8 +17,8 @@
       "date": "2026-12-31",
       "value": 47.729,
       "status": "ok",
-      "source_updated_at": "2026-12-31T14:40:00+08:00",
-      "last_success_at": "2026-12-31T08:22:05Z"
+      "source_updated_at": "2026-12-31T18:10:00+08:00",
+      "last_success_at": "2027-01-01T08:45:24Z"
     },
     "trendforce.dram_spot.ddr4_16gb": {
       "id": "trendforce.dram_spot.ddr4_16gb",
@@ -34,8 +34,8 @@
       "date": "2026-12-31",
       "value": 60.625,
       "status": "ok",
-      "source_updated_at": "2026-12-31T14:40:00+08:00",
-      "last_success_at": "2026-12-31T08:22:05Z"
+      "source_updated_at": "2026-12-31T18:10:00+08:00",
+      "last_success_at": "2027-01-01T08:45:24Z"
     },
     "trendforce.nand_spot.512gb_tlc": {
       "id": "trendforce.nand_spot.512gb_tlc",
@@ -52,7 +52,7 @@
       "value": 9.236,
       "status": "lagging",
       "source_updated_at": "2026-12-21T14:40:00+08:00",
-      "last_success_at": "2026-12-31T08:22:05Z"
+      "last_success_at": "2027-01-01T08:45:24Z"
     },
     "fred.PCOPPUSDM": {
       "id": "fred.PCOPPUSDM",
@@ -68,7 +68,7 @@
       "value": 13108.5580952381,
       "status": "ok",
       "source_updated_at": null,
-      "last_success_at": "2026-12-31T08:22:05Z"
+      "last_success_at": "2027-01-01T08:45:24Z"
     },
     "fred.PALUMUSDM": {
       "id": "fred.PALUMUSDM",
@@ -84,7 +84,7 @@
       "value": 3091.6438095238,
       "status": "ok",
       "source_updated_at": null,
-      "last_success_at": "2026-12-31T08:22:05Z"
+      "last_success_at": "2027-01-01T08:45:24Z"
     },
     "fred.PNICKUSDM": {
       "id": "fred.PNICKUSDM",
@@ -100,7 +100,7 @@
       "value": 15645.9228571429,
       "status": "ok",
       "source_updated_at": null,
-      "last_success_at": "2026-12-31T08:22:05Z"
+      "last_success_at": "2027-01-01T08:45:24Z"
     },
     "fred.PTINUSDM": {
       "id": "fred.PTINUSDM",
@@ -116,7 +116,7 @@
       "value": 44150.9166666667,
       "status": "ok",
       "source_updated_at": null,
-      "last_success_at": "2026-12-31T08:22:05Z"
+      "last_success_at": "2027-01-01T08:45:24Z"
     }
   }
 }
